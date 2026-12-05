@@ -1388,5 +1388,15 @@
   "confidence": "high",
   "note": "matched Charlotte, North Carolina",
   "forecast_hourly": "https://api.weather.gov/gridpoints/GSP/119,65/forecast/hourly"
+ },
+ "3839": {
+  "venue": "MetLife Stadium",
+  "city": "East Rutherford",
+  "state": "NJ",
+  "lat": 40.83399,
+  "lon": -74.09709,
+  "confidence": "high",
+  "note": "matched East Rutherford, New Jersey",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/OKX/29,47/forecast/hourly"
  }
 }
