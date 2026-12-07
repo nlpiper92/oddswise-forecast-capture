@@ -1398,5 +1398,15 @@
   "confidence": "high",
   "note": "matched East Rutherford, New Jersey",
   "forecast_hourly": "https://api.weather.gov/gridpoints/OKX/29,47/forecast/hourly"
+ },
+ "3689": {
+  "venue": "Cramton Bowl",
+  "city": "Montgomery",
+  "state": "AL",
+  "lat": 32.36681,
+  "lon": -86.29997,
+  "confidence": "high",
+  "note": "matched Montgomery, Alabama",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/BMX/81,35/forecast/hourly"
  }
 }
