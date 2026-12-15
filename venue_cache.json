@@ -1408,5 +1408,15 @@
   "confidence": "high",
   "note": "matched Montgomery, Alabama",
   "forecast_hourly": "https://api.weather.gov/gridpoints/BMX/81,35/forecast/hourly"
+ },
+ "3766": {
+  "venue": "Independence Stadium",
+  "city": "Shreveport",
+  "state": "LA",
+  "lat": 32.52515,
+  "lon": -93.75018,
+  "confidence": "high",
+  "note": "matched Shreveport, Louisiana",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/SHV/74,69/forecast/hourly"
  }
 }
