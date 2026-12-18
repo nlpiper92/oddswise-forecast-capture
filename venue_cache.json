@@ -1418,5 +1418,25 @@
   "confidence": "high",
   "note": "matched Shreveport, Louisiana",
   "forecast_hourly": "https://api.weather.gov/gridpoints/SHV/74,69/forecast/hourly"
+ },
+ "4102": {
+  "venue": "Yankee Stadium",
+  "city": "Bronx",
+  "state": "NY",
+  "lat": 40.93815,
+  "lon": -73.83208,
+  "confidence": "high",
+  "note": "matched Bronxville, New York",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/OKX/38,53/forecast/hourly"
+ },
+ "4245": {
+  "venue": "Fenway Park",
+  "city": "Boston",
+  "state": "MA",
+  "lat": 42.35843,
+  "lon": -71.05977,
+  "confidence": "high",
+  "note": "matched Boston, Massachusetts",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/BOX/71,101/forecast/hourly"
  }
 }
