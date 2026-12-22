@@ -1438,5 +1438,15 @@
   "confidence": "high",
   "note": "matched Boston, Massachusetts",
   "forecast_hourly": "https://api.weather.gov/gridpoints/BOX/71,101/forecast/hourly"
+ },
+ "4013": {
+  "venue": "Camping World Stadium",
+  "city": "Orlando",
+  "state": "FL",
+  "lat": 28.53834,
+  "lon": -81.37924,
+  "confidence": "high",
+  "note": "matched Orlando, Florida",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/MLB/26,68/forecast/hourly"
  }
 }
