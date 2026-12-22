@@ -1448,5 +1448,15 @@
   "confidence": "high",
   "note": "matched Orlando, Florida",
   "forecast_hourly": "https://api.weather.gov/gridpoints/MLB/26,68/forecast/hourly"
+ },
+ "3712": {
+  "venue": "EverBank Stadium",
+  "city": "Jacksonville",
+  "state": "FL",
+  "lat": 30.33218,
+  "lon": -81.65565,
+  "confidence": "high",
+  "note": "matched Jacksonville, Florida",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/JAX/66,65/forecast/hourly"
  }
 }
