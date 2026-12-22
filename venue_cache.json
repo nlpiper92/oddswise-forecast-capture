@@ -1458,5 +1458,15 @@
   "confidence": "high",
   "note": "matched Jacksonville, Florida",
   "forecast_hourly": "https://api.weather.gov/gridpoints/JAX/66,65/forecast/hourly"
+ },
+ "3810": {
+  "venue": "Nissan Stadium",
+  "city": "Nashville",
+  "state": "TN",
+  "lat": 36.16589,
+  "lon": -86.78444,
+  "confidence": "high",
+  "note": "matched Nashville, Tennessee",
+  "forecast_hourly": "https://api.weather.gov/gridpoints/OHX/50,57/forecast/hourly"
  }
 }
